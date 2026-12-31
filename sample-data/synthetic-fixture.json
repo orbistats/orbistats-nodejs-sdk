@@ -1,0 +1,9 @@
+{
+  "NOTICE": "SYNTHETIC EDUCATIONAL DATA ONLY. Not an Orbistats API response and not a real fixture.",
+  "synthetic": true,
+  "example": {
+    "localId": "demo-fixture-001",
+    "label": "Illustrative match record",
+    "statusLabel": "sample-only"
+  }
+}

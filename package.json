@@ -1,0 +1,17 @@
+{
+  "name": "@orbistats/nodejs-sdk",
+  "version": "0.1.0",
+  "description": "Contract-safe Node.js integration toolkit and enterprise sports-data engineering patterns for Orbistats.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "files": ["src", "docs", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "lint": "node --check src/index.js && node --check src/client.js && node --check src/retry.js",
+    "demo": "node examples/synthetic-demo.js"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
